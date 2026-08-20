@@ -1,0 +1,47 @@
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual environments ---
+venv/
+env/
+ENV/
+.env
+.venv
+
+# --- Distribution / packaging ---
+build/
+dist/
+*.egg-info/
+
+# --- Jupyter / IPython ---
+profile_default/
+ipython_config.py
+
+# --- OS junk files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- Data & model files (uncomment if you don't want to upload large files) ---
+# *.csv
+# *.h5
+# *.pkl
+# *.joblib
+
+# --- Generated output images (uncomment if you don't want plots tracked) ---
+# *.png
+# *.jpg
+
+# --- Logs ---
+*.log

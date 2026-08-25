@@ -5,7 +5,7 @@ A hands-on notebook exploring the **Curse of Dimensionality** — why adding mor
 ## 📌 What's inside
 
 - **Live demo** of distance concentration as dimensions increase (2 → 10,000)
-- **Real experiment**: KNN accuracy on the `digits` dataset drops from **97% → 30%** as useless noise columns are added (0 → 3000)
+- **Real experiment**: KNN accuracy on the `digits` dataset drop from **97% → 30%** as useless noise columns are added (0 → 3000)
 - **Fix #1 — PCA**: recovers most of the lost accuracy by compressing noisy columns into information-rich components
 - **Fix #2 — t-SNE**: visualizing 64-dimensional data in 2D
 - **Fix #3 — Feature Selection (Filter method)**: `VarianceThreshold`

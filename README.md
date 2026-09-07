@@ -32,7 +32,7 @@ More columns isn't automatically better — irrelevant/noisy dimensions can acti
    ```
 2. Install dependencies
    ```bash
-   pip install numpy pandas matplotlib scikit-learn jupyter
+   pip install numpy pandas matplotlib scikit-learn jupyter (can use Anaconda )
    ```
 3. Launch the notebook
    ```bash
